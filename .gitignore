@@ -1,0 +1,27 @@
+# Environment variables
+.env
+
+# Go build artifacts
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Go coverage
+coverage.out
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
